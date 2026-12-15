@@ -20,7 +20,7 @@ Install on Prized
 2.  In your terminal, run the one-command signup, which also starts a box:
 npx prized
 3.  Open a shell on your box and clone the panel:
-git clone https://github.com/YOUR_USERNAME/steno-panel.git
+git clone https://github.com/mrduckystarytoffcial/Steno-Panel
 cd steno-panel
 4.  Install the dependencies:
 npm install
