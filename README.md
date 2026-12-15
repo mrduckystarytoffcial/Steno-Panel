@@ -34,7 +34,7 @@ npm start
 8.  Open http://localhost:3000 in your browser. Prized forwards the box ports to localhost.
 One-line install
 After you upload the project to GitHub, this single command installs everything:
-git clone https://github.com/YOUR_USERNAME/steno-panel.git && cd steno-panel && npm install && cp .env.example .env && npm start
+git clone https://github.com/mrduckystarytoffcial/Steno-Panel&& cd steno-panel && npm install && cp .env.example .env && npm start
 Settings (.env)
 • PANEL_PASSWORD: your login password. Change it.
 • SESSION_SECRET: any long random text.
